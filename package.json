@@ -44,7 +44,7 @@
     "jest": "^24.9.0",
     "less": "^3.10.3",
     "less-loader": "^5.0.0",
-    "rollup": "^1.25.1",
+    "rollup": "^2.80.0",
     "rollup-plugin-less": "^1.1.2",
     "rollup-plugin-livereload": "^1.0.4",
     "rollup-plugin-serve": "^1.0.1",
